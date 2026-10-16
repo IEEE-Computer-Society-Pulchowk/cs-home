@@ -463,6 +463,372 @@ export const CERTIFICATES: Certificate[] = [
     "name": "Bhabuk Ghimire",
     "eventSlug": "mini-conference-and-researchers-meetup",
     "templateId": "2026-mini-conference-and-researchers-meetup-reviewers"
+  },
+  {
+    "email": "utsabrajbhattarai1@gmail.com",
+    "name": "Utsab Raj Bhattarai",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-first"
+  },
+  {
+    "email": "contact.sudeepm@gmail.com",
+    "name": "Sudeep Mishra",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-second"
+  },
+  {
+    "email": "adhikariarpan2063@gmail.com",
+    "name": "Arpan Adhikari",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-third"
+  },
+  {
+    "email": "prasubhpokharel65@gmail.com",
+    "name": "Prasubh Pokharel",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-honorable-mention"
+  },
+  {
+    "email": "cmukunda95@gmail.com",
+    "name": "Mukunda Chaudhary",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-honorable-mention"
+  },
+  {
+    "email": "aakku@adarashagaihre.com.np",
+    "name": "Adarasha Gaihre",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-honorable-mention"
+  },
+  {
+    "email": "082bct042.nischal@pcampus.edu.np",
+    "name": "Nischal Dangol",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-honorable-mention"
+  },
+  {
+    "email": "081bct022.arya@pcampus.edu.np",
+    "name": "Arya Jha",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-honorable-mention"
+  },
+  {
+    "email": "080bme017.kabigya@pcampus.edu.np",
+    "name": "Kabigya Pokharel",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-honorable-mention"
+  },
+  {
+    "email": "ajha63002@gmail.com",
+    "name": "Aaditya Kumar Jha",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "pokharelaarya61@gmail.com",
+    "name": "Aarya Pokharel",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "dulalaayush56@gmail.com",
+    "name": "Aayush Dulal",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "082bct005.aayush@pcampus.edu.np",
+    "name": "Aayush Parajuli",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "dhitalabhi17@gmail.com",
+    "name": "Abhishek Dhital",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "aakku@adarashagaihre.com.np",
+    "name": "Adarasha Gaihre",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "alinfinity365@gmail.com",
+    "name": "Aliz Bhattarai",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "anisharyal09@gmail.com",
+    "name": "Anish Aryal",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "anuj.khatakho2@gmail.com",
+    "name": "Anuj Khatakho",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "sapkotaanuj65@gmail.com",
+    "name": "Anuj Sapkota",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "adhikariarpan2063@gmail.com",
+    "name": "Arpan Adhikari",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "081bct022.arya@pcampus.edu.np",
+    "name": "Arya Jha",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "asmitpasa2063@gmail.com",
+    "name": "Asmit khanal",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "bibekghimire773@gmail.com",
+    "name": "Bibek Ghimire",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "bishwashkafle11@gmail.com",
+    "name": "Bishwash Kafle",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "bkhattri16@gmail.com",
+    "name": "Dhan Bahadur Khattri",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "dipacedev006@gmail.com",
+    "name": "Dipesh Dev",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "gaurabkc73@gmail.com",
+    "name": "Gaurav K.C.",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "yadavgaurishankar369@gmail.com",
+    "name": "Gauri Shankar Yadav",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "ishant.251348@ncit.edu.np",
+    "name": "Ishant joshi",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "080bme017.kabigya@pcampus.edu.np",
+    "name": "Kabigya Pokharel",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "krishnakarki1996@gmail.com",
+    "name": "Krishna Karki",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "mahendrasharma.xy@gmail.com",
+    "name": "Mahendra Sharma",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "manjilpoudel01@gmail.com",
+    "name": "Manjil Poudel",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "manusharankumar@gmail.com",
+    "name": "Manu Sharan Kumar",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "082bel043.mission@pcampus.edu.np",
+    "name": "Mission Mahara",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "cmukunda95@gmail.com",
+    "name": "Mukunda Chaudhary",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "nirvikkc.ktm@gmail.com",
+    "name": "Nirvik K.C.",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "082bct042.nischal@pcampus.edu.np",
+    "name": "Nischal Dangol",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "081bct048.nugaw@pcampus.edu.np",
+    "name": "Nugaw Ratna Shakya",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "piyushpandeya013@gmail.com",
+    "name": "Piyush Pandey",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "prasannapaudel222@gmail.com",
+    "name": "Prasanna Paudel",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "prasubhpokharel65@gmail.com",
+    "name": "Prasubh Pokharel",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "pratikkamali123@gmail.com",
+    "name": "Pratik Kamali",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "081bct061.prayusha@pcampus.edu.np",
+    "name": "Prayusha Pokhrel",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "iampremacharya@gmail.com",
+    "name": "Prem Acharya",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "adhikaritu806@gmail.com",
+    "name": "Ritu Adhikari",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "rohitsingh.ku.soe@gmail.com",
+    "name": "Rohit Singh",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "sagunbastola34@gmail.com",
+    "name": "Sagun Bastola",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "082bct071.samir@pcampus.edu.np",
+    "name": "samir prasad chaudhary",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "081bct072.samrachana@pcampus.edu.np",
+    "name": "Samrachana sharma",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "sandesh.231335@ncit.edu.np",
+    "name": "Sandesh Khadka",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "shridal99@gmail.com",
+    "name": "Shrijan Dahal",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "siddharth2062.karn@gmail.com",
+    "name": "Siddharth Karn",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "subodhgyawali64@gmail.com",
+    "name": "Subodh Gyawali",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "contact.sudeepm@gmail.com",
+    "name": "Sudeep Mishra",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "suzal6635@gmail.com",
+    "name": "Sujal Dawadi",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "sapkotaswikrit@gmail.com",
+    "name": "Swikrit Sapkota",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "chongbangtangsep12345@gmail.com",
+    "name": "Tangsep Chongbang",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "rust41772@gmail.com",
+    "name": "Amrit Acharya",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "utsabrajbhattarai1@gmail.com",
+    "name": "Utsab Raj Bhattarai",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "yugpradhan2065@gmail.com",
+    "name": "Yug Pradhan",
+    "eventSlug": "ieeextreme",
+    "templateId": "2026-xtreme-shadows-participation"
   }
 ];
 

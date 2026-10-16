@@ -29,6 +29,12 @@ export interface TextField {
   // field's bottom edge instead of vertically centered.
   overflow?: OverflowMode;
   minFontSize?: number;
+  // Absolute viewBox y for the alphabetic baseline (fill mode only). Pins
+  // placement so the browser and the batch export render identically: the
+  // default anchors to `fontBoundingBoxDescent`, whose value is
+  // implementation-defined (e.g. Arima is ~0.56em in @napi-rs/canvas but
+  // ~0.22em in Chrome, shifting the name ~23px).
+  baselineY?: number;
 }
 
 export interface Template {

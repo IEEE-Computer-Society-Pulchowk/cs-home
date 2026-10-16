@@ -85,9 +85,17 @@ export function layoutText(text: string, field: TextField, ctx: Measurable) {
   const x = anchorX(field);
 
   if ((field.overflow ?? "shrink") === "fill") {
-    ctx.font = `${fontSize}px ${field.fontFamily}`;
-    const descent = ctx.measureText(text).fontBoundingBoxDescent ?? 0;
-    const y = field.y + field.height - descent; // bottom edge, not center
+    // baselineY pins the alphabetic baseline to an absolute viewBox y so the
+    // browser and the Node export agree — the fallback measures
+    // fontBoundingBoxDescent instead, which is renderer-defined. See TextField.
+    let y: number;
+    if (field.baselineY != null) {
+      y = field.baselineY;
+    } else {
+      ctx.font = `${fontSize}px ${field.fontFamily}`;
+      const descent = ctx.measureText(text).fontBoundingBoxDescent ?? 0;
+      y = field.y + field.height - descent; // bottom edge, not center
+    }
     return { fontSize, lines, x, startY: y, singleLineY: y, lineHeight: fontSize * LINE_HEIGHT, baseline: "alphabetic" as const };
   }
 

@@ -1,0 +1,21 @@
+{
+  "templateId": "2026-xtreme-shadows-participation",
+  "displayName": "XTREME SHADOWS 2026 (Participation)",
+  "viewBox": { "width": 1684, "height": 1191 },
+  "background": "/certificates/templates/2026-xtreme-shadows-participation.svg",
+  "fields": {
+    "name": {
+      "x": 482,
+      "y": 629,
+      "width": 720,
+      "height": 80,
+      "fontSize": 68,
+      "minFontSize": 36,
+      "fontFamily": "Arima",
+      "fill": "#cb7c07",
+      "textAnchor": "middle",
+      "overflow": "fill",
+      "baselineY": 671
+    }
+  }
+}
