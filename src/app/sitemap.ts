@@ -60,6 +60,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
             changeFrequency: "monthly",
             priority: 0.3,
         },
+        {
+            url: `${SITE_URL}/apply`,
+            changeFrequency: "weekly",
+            priority: 0.9,
+        },
         ...eventUrls,
         ...blogUrls,
         ...peopleUrls,

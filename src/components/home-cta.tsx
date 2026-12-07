@@ -28,7 +28,7 @@ const HomeCTA: React.FC = () => {
             title="Opens in a new tab"
             className="inline-flex items-center gap-2 px-8 py-4 bg-ieee-cs-orange text-black rounded-full font-bold shadow-lg shadow-ieee-cs-orange/20 hover:bg-amber-400 transition-[translate,scale,background-color,box-shadow] duration-200 ease-out hover:-translate-y-0.5 active:scale-[0.97]"
           >
-            Become a Member
+            Join Global IEEE
             <FaExternalLinkAlt size={16} className="opacity-70" />
           </a>
         </div>

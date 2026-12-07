@@ -29,6 +29,7 @@ const HomeHero: React.FC = () => {
             foster technological innovation and excellence in Nepal.
           </p>
 
+          <div className="inline-flex flex-col gap-4 w-full sm:w-auto">
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <a
               href="https://www.ieee.org/membership/join/index.html"
@@ -37,7 +38,7 @@ const HomeHero: React.FC = () => {
               title="Opens in a new tab"
               className="w-full sm:w-auto px-8 py-3.5 bg-ieee-cs-orange text-black rounded-full font-semibold shadow-lg shadow-ieee-cs-orange/30 hover:bg-amber-400 transition-[scale,background-color,box-shadow] duration-200 ease-out flex items-center justify-center active:scale-[0.97]"
             >
-              Become a Member{" "}
+              Join Global IEEE{" "}
               <FaExternalLinkAlt size={14} className="inline ml-2 opacity-80" />
             </a>
             <Link
@@ -50,6 +51,18 @@ const HomeHero: React.FC = () => {
                 className="ml-2 group-hover:translate-x-1 transition-transform"
               />
             </Link>
+          </div>
+          {/* shortcut: temporary 2027 recruitment button, remove when applications close */}
+          <Link
+            href="/apply"
+            className="w-full px-8 py-3.5 bg-black text-white rounded-full font-semibold hover:bg-gray-800 transition-[scale,background-color] duration-200 ease-out flex items-center justify-center group active:scale-[0.97]"
+          >
+            Join the Club{" "}
+            <FaChevronRight
+              size={18}
+              className="ml-2 group-hover:translate-x-1 transition-transform"
+            />
+          </Link>
           </div>
         </div>
       </div>

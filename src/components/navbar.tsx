@@ -27,6 +27,13 @@ const Navbar: React.FC = () => {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
+  useEffect(() => {
+    if (!isOpen) return;
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setIsOpen(false);
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [isOpen]);
+
   const isHome = pathname === "/";
   const floatOverHero = isHome && !scrolled && !isOpen;
   const navClass = `fixed w-full z-50 transition-[padding,background-color,box-shadow,border-color] duration-300 ease-out ${
@@ -77,7 +84,7 @@ className={`text-sm font-medium tracking-wide transition-colors duration-200 hov
                 title="Opens in a new tab"
                 className="px-5 py-2 rounded-full text-sm font-semibold transition-[scale,background-color] duration-200 ease-out hover:scale-105 active:scale-[0.97] bg-ieee-cs-orange text-black hover:bg-amber-400"
               >
-                Become a Member{" "}
+                Join Global IEEE{" "}
                 <FaExternalLinkAlt size={12} className="inline mb-0.5 ml-1 opacity-80" />
               </a>
             )}
@@ -90,7 +97,7 @@ className={`text-sm font-medium tracking-wide transition-colors duration-200 hov
               aria-expanded={isOpen}
               aria-controls="mobile-menu"
               aria-label={isOpen ? "Close navigation menu" : "Open navigation menu"}
-              className={textClass}
+              className={`${textClass} p-2.5 -mr-2.5`}
             >
               {isOpen ? <FaTimes size={24} /> : <FaBars size={24} />}
             </button>
@@ -100,13 +107,20 @@ className={`text-sm font-medium tracking-wide transition-colors duration-200 hov
 
       {/* Mobile Menu Dropdown */}
       {isOpen && (
-        <div id="mobile-menu" className="md:hidden absolute top-full left-0 w-full bg-white shadow-lg border-b border-gray-100 py-4 px-4 flex flex-col space-y-4">
+        <div
+          className="md:hidden absolute top-full left-0 w-full h-dvh bg-black/20"
+          aria-hidden="true"
+          onClick={() => setIsOpen(false)}
+        />
+      )}
+      {isOpen && (
+        <div id="mobile-menu" className="md:hidden absolute top-full left-0 w-full bg-white shadow-lg border-b border-gray-100 py-2 px-4 flex flex-col">
           {NAV_LINKS.map((link) => (
             <Link
               key={link.path}
               href={link.path}
               onClick={() => setIsOpen(false)}
-              className={`block text-base font-medium text-gray-800 hover:text-black ${
+              className={`block py-3 text-base font-medium text-gray-800 hover:text-black ${
                 pathname === link.path ? "text-black font-semibold" : ""
               }`}
             >
@@ -118,9 +132,9 @@ className={`text-sm font-medium tracking-wide transition-colors duration-200 hov
             target="_blank"
             rel="noreferrer"
             title="Opens in a new tab"
-            className="block text-center w-full py-3 bg-ieee-cs-orange text-black rounded-lg font-semibold hover:bg-amber-400"
+            className="block text-center w-full mt-2 mb-2 py-3 bg-ieee-cs-orange text-black rounded-lg font-semibold hover:bg-amber-400"
           >
-            Become a Member{" "}
+            Join Global IEEE{" "}
             <FaExternalLinkAlt size={12} className="inline mb-0.5 ml-1 opacity-80" />
           </a>
         </div>
