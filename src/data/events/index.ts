@@ -9,9 +9,10 @@ import { GraphicsDesignWorkshop } from "./graphics-design-workshop";
 import { HackAFlag } from "./hack-a-flag";
 import { ProfDrMagneJorgensenSession } from "./prof-dr-magne-jorgensen-session";
 import { MiniConferenceAndResearchersMeetup } from "./mini-conference-and-researchers-meetup";
+import { backend101 } from "./backend-101";
 import type { EventRecord } from "./types";
 
-export const EVENTS = [IEEEXtreme, Stemfluence, WebScraping101, Linux101, ConceptCatalyst, IEEECubingNepal2025, ScholarsInTheMaking, GraphicsDesignWorkshop, HackAFlag, ProfDrMagneJorgensenSession, MiniConferenceAndResearchersMeetup];
+export const EVENTS = [IEEEXtreme, Stemfluence, WebScraping101, Linux101, ConceptCatalyst, IEEECubingNepal2025, ScholarsInTheMaking, GraphicsDesignWorkshop, HackAFlag, ProfDrMagneJorgensenSession, MiniConferenceAndResearchersMeetup, backend101];
 
 export type { EventRecord } from "./types";
 
