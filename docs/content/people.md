@@ -4,11 +4,11 @@
 * **Images:** `public/people/<person-slug>.webp` (or set `imageUrl` explicitly)
 
 ```typescript
-"PUL081BCT013": person("PUL081BCT013", "Abishek Parajuli", 101478591, {
-  imageUrl: "/people/abishek-parajuli.webp", // optional; defaults to /people/<slug>.webp
-  linkedin: "https://www.linkedin.com/in/...", // optional
-  github: "https://github.com/...", // optional
-  instagram: "https://www.instagram.com/...", // optional
+"jane-doe": person("jane-doe", "Jane Doe", 100000000, {
+  imageUrl: "/people/jane-doe.webp", // optional; defaults to /people/<slug>.webp
+  linkedin: "https://www.linkedin.com/in/jane-doe", // optional
+  github: "https://github.com/jane-doe", // optional
+  instagram: "https://www.instagram.com/jane-doe", // optional
 }),
 ```
 

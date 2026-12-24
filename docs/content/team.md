@@ -12,8 +12,8 @@ Add a `member` call inside a year in `TEAM_YEARS`:
   sort: 2026,
   committees: [
     committee("officers", "Officers", 10, [
-      member("PUL080BCT049", "Chair", 10),
-      member("PUL080BCT003", "Web Master", 50),
+      member("jane-doe", "Chair", 10),
+      member("john-doe", "Web Master", 50),
     ]),
   ],
 }

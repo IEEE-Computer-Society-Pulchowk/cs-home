@@ -20,7 +20,7 @@ generated first.
 
    ```csv
    name,email,eventSlug,templateId
-   Sajiya Aryal,sajiya@example.com,linux-101,2026-linux101-participation
+   Jane Doe,jane@example.com,my-event,my-event-2026-participation
    ```
 
    | Column | Notes |

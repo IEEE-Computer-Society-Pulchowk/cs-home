@@ -13,15 +13,15 @@ slug in `src/data/events/index.ts`.
 title: "Launch of the IEEE Computer Society Website"
 excerpt: "A brief summary shown on cards."
 date: "May 20, 2026"
-author: "PUL080BCT003"              # Person ID from people.ts
+author: "jane-doe"                   # Person ID from people.ts
 category: "Technology"
-event: "linux-101"                  # Optional — event slug
+event: "my-event"                   # Optional — event slug
 readTime: "5 min read"
 thumbnail: "/blogs/website-launch.jpg"
 ---
 
 Your markdown article goes here.
-Mention a member with `@{personId}` (e.g. `@{PUL080BCT003}`) to render a
+Mention a member with `@{personId}` (e.g. `@{jane-doe}`) to render a
 link to their profile.
 ```
 

@@ -45,7 +45,7 @@ Register it in `src/data/events/index.ts`:
 ```typescript
 import { MyNewEvent } from "./my-new-event";
 
-export const EVENTS = [IEEEXtreme, Stemfluence, MyNewEvent];
+export const EVENTS = [OtherEvent, MyNewEvent];
 ```
 
 Long event descriptions can use `descriptionFile` (in the event folder)
