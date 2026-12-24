@@ -14,7 +14,7 @@ All scripts are Bun scripts in `scripts/` and are also exposed as
 | `bun run images:og` | `generate-og-image.mjs` | Regenerate `public/og-image.png` |
 | `bun run cert:generate` | `generate-certificates.mjs` | Append batch CSV rows to certificate data |
 | `bun run cert:export-images` | `export-certificate-images.mjs` | Render certificate PNGs + mail CSV |
-| `bun run cert:bbox` | `bbox_tool.py` | Measure template field boxes (needs `.venv`) |
+| `bun run cert:bbox` | `bbox_tool.py` | Measure template field boxes; auto-sets up `.venv` + requirements if missing |
 | `bun run py:setup` | — | Create `.venv` and install `requirements.txt` |
 | `bun run indexnow` | `indexnow.mjs` | Submit URLs to IndexNow |
 

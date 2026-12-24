@@ -81,6 +81,10 @@ SVG background and prints `x,y,width,height`):
 bun run cert:bbox
 ```
 
+If `.venv` or its packages are missing, `cert:bbox` automatically runs
+`bun run py:setup` (creates `.venv` and `pip install -r requirements.txt`).
+It needs system `python` with venv support and Tk (`python3-tk` on Debian/Ubuntu).
+
 ## Add a custom font
 
 **TTF only.** A template's `fontFamily` is rendered by two independent

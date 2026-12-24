@@ -33,7 +33,7 @@ Run from the repo root with Bun installed.
 | `bun run images:og` | Regenerate `public/og-image.png` from `logo-orange.svg` |
 | `bun run cert:generate <csv...>` | Append new certificate rows to `src/data/certificates/index.ts` |
 | `bun run cert:export-images <csv...>` | Render certificate PNGs into `cert-exports/` + emit mail CSV |
-| `bun run cert:bbox` | GUI tool (`scripts/bbox_tool.py`) to measure template bounding boxes; needs `.venv` |
+| `bun run cert:bbox` | GUI (`scripts/bbox_tool.py`) to measure template bounding boxes; auto-creates `.venv` + pip installs `requirements.txt` if missing (needs system `python` + Tk). Run `bun run py:setup` manually to reinstall. |
 | `bun run py:setup` | Create `.venv` and install `requirements.txt` for the bbox tool |
 | `bun run indexnow [url]` | Submit production sitemap URLs (or one URL) to IndexNow |
 

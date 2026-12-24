@@ -11,7 +11,7 @@
     "lint": "eslint",
     "cert:generate": "bun run scripts/generate-certificates.mjs",
     "cert:export-images": "bun run scripts/export-certificate-images.mjs",
-    "cert:bbox": "test -d .venv || bun run py:setup; .venv/bin/python scripts/bbox_tool.py",
+    "cert:bbox": ".venv/bin/python -c 'import PIL, cairosvg, tkinter' 2>/dev/null || bun run py:setup; .venv/bin/python scripts/bbox_tool.py",
     "images:convert": "bun run scripts/convert-images.mjs",
     "images:og": "bun run scripts/generate-og-image.mjs",
     "images:thumbnails": "bun run scripts/generate-thumbnails.mjs",
