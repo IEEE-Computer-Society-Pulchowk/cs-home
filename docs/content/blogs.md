@@ -1,5 +1,9 @@
 # Blogs
 
+**Prerequisites (only if used):** `author` and `@{personId}` mentions must
+match a person in `src/data/people.ts`; `event` must match a registered event
+slug in `src/data/events/index.ts`.
+
 * **Folder:** `src/content/blogs/`
 * **Thumbnails:** `public/blogs/`
 * Filename becomes the slug (`<slug>.md`).

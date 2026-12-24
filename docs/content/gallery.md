@@ -1,5 +1,8 @@
 # Gallery
 
+**Prerequisite (only if used):** `event` must match an existing event slug in
+`src/data/events/` (registered in `src/data/events/index.ts`).
+
 * **Edit:** `src/data/gallery.ts`
 * **Images:** `public/gallery/`
 

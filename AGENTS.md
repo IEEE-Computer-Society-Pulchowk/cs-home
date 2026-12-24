@@ -96,6 +96,9 @@ docs/                     task guides: content/ (per type), images.md, certifica
   comma split, required columns `name,email,eventSlug,templateId`, extra
   columns preserved). Do not add a CSV library unless a real file needs it;
   the `shortcut:` comment says when to upgrade.
+- **Dependency order:** people before team/blogs, events before event-linked
+  blogs/gallery, certificate font/art before template JSON before cert CSV.
+  Full chain in `docs/content/README.md` and `docs/certificates.md`.
 - **Member data integrity is tested.** `src/data/__tests__/people.test.ts`
   rejects duplicate person IDs, membership IDs, and slugs;
   `team.test.ts` validates team references. Team members reference people by

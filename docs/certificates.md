@@ -8,6 +8,12 @@ Identity is `(templateId + normalized lowercase email)`. Re-running keeps the
 same URL; the same person can hold multiple templates (participation,
 achievement, etc.).
 
+**Order of operations:** custom font (TTF + `@font-face`) → background art →
+template JSON registered in `templates/index.ts` → CSV rows with that
+`templateId` → `cert:generate` → `cert:export-images`. A CSV row fails if its
+`templateId` isn't registered, and PNG export fails if the certificate wasn't
+generated first.
+
 ## Issue a batch
 
 1. Fill a CSV with these required columns (any order, extra columns are kept):

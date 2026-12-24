@@ -1,5 +1,8 @@
 # Linking Content to Events
 
+**Prerequisite:** the event must already exist under `src/data/events/<slug>/`
+and be registered in `src/data/events/index.ts`.
+
 Blogs and gallery items accept an optional `event` slug. Setting it:
 
 * Shows the item on the event detail page

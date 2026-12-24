@@ -1,5 +1,9 @@
 # Events
 
+**No content prerequisites.** An event exists before blogs/gallery items can
+reference its slug via `event`. Register it in `src/data/events/index.ts` so
+other content and event pages can resolve it.
+
 * **Directory:** `src/data/events/<slug>/index.ts`
 * **Images:** `public/events/<slug>/<slug>-<year>.webp`
   (default thumbnail is the latest year; override with `thumbnail`).

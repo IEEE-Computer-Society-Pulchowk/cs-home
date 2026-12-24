@@ -1,5 +1,7 @@
 # Team / Committee Assignments
 
+**Prerequisite:** the person must already exist in `src/data/people.ts`.
+
 * **Edit:** `src/data/team.ts`
 
 Add a `member` call inside a year in `TEAM_YEARS`:
