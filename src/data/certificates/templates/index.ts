@@ -11,6 +11,7 @@ import y2026XtremeShadowsHonorableMention from "./2026-xtreme-shadows-honorable-
 import y2026XtremeShadowsFirst from "./2026-xtreme-shadows-first.json";
 import y2026XtremeShadowsSecond from "./2026-xtreme-shadows-second.json";
 import y2026XtremeShadowsThird from "./2026-xtreme-shadows-third.json";
+import y2026backend101 from "./2026-backend101.json"
 
 const TEMPLATES: Record<string, Template> = {
   demo: demo as Template,
@@ -23,6 +24,7 @@ const TEMPLATES: Record<string, Template> = {
   "2026-xtreme-shadows-first": y2026XtremeShadowsFirst as Template,
   "2026-xtreme-shadows-second": y2026XtremeShadowsSecond as Template,
   "2026-xtreme-shadows-third": y2026XtremeShadowsThird as Template,
+  "2026-backend101": y2026backend101 as Template,
 };
 
 for (const [templateId, template] of Object.entries(TEMPLATES)) {

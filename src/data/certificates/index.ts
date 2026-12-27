@@ -829,6 +829,150 @@ export const CERTIFICATES: Certificate[] = [
     "name": "Yug Pradhan",
     "eventSlug": "ieeextreme",
     "templateId": "2026-xtreme-shadows-participation"
+  },
+  {
+    "email": "083bei001.aadarsha@pcampus.edu.np",
+    "name": "Aadarsha Rijal",
+    "eventSlug": "2026-backend101",
+    "templateId": "2026-backend101"
+  },
+  {
+    "email": "083bct001.aarjal@pcampus.edu.np",
+    "name": "Aarjal Bhattarai",
+    "eventSlug": "2026-backend101",
+    "templateId": "2026-backend101"
+  },
+  {
+    "email": "abhiyanshrestha123@gmail.com",
+    "name": "Abhiyan Shrestha",
+    "eventSlug": "2026-backend101",
+    "templateId": "2026-backend101"
+  },
+  {
+    "email": "082bct008.aliz@pcampus.edu.np",
+    "name": "Aliz Bhattarai",
+    "eventSlug": "2026-backend101",
+    "templateId": "2026-backend101"
+  },
+  {
+    "email": "083bei006.anik@pcampus.edu.np",
+    "name": "Anik Mandal",
+    "eventSlug": "2026-backend101",
+    "templateId": "2026-backend101"
+  },
+  {
+    "email": "082bct026.bishnu@pcampus.edu.np",
+    "name": "Bishnu Pradhan",
+    "eventSlug": "2026-backend101",
+    "templateId": "2026-backend101"
+  },
+  {
+    "email": "083bct029.dipson@pcampus.edu.np",
+    "name": "Dipson Shrestha",
+    "eventSlug": "2026-backend101",
+    "templateId": "2026-backend101"
+  },
+  {
+    "email": "khanalharshit@gmail.com",
+    "name": "Harshit Khanal",
+    "eventSlug": "2026-backend101",
+    "templateId": "2026-backend101"
+  },
+  {
+    "email": "ankitsapkota231@gmail.com",
+    "name": "Jay Sapkota",
+    "eventSlug": "2026-backend101",
+    "templateId": "2026-backend101"
+  },
+  {
+    "email": "083bct038.kushal@pcampus.edu.np",
+    "name": "Kushal Dangal",
+    "eventSlug": "2026-backend101",
+    "templateId": "2026-backend101"
+  },
+  {
+    "email": "083bct041.mahesh@pcampus.edu.np",
+    "name": "Mahesh Pangeni",
+    "eventSlug": "2026-backend101",
+    "templateId": "2026-backend101"
+  },
+  {
+    "email": "083bct042.manan@pcampus.edu.np",
+    "name": "Manan Shrestha",
+    "eventSlug": "2026-backend101",
+    "templateId": "2026-backend101"
+  },
+  {
+    "email": "083bct045.mansoon@pcampus.edu.np",
+    "name": "Mansoon KC",
+    "eventSlug": "2026-backend101",
+    "templateId": "2026-backend101"
+  },
+  {
+    "email": "082bel043.mission@pcampus.edu.np",
+    "name": "Mission Mahara",
+    "eventSlug": "2026-backend101",
+    "templateId": "2026-backend101"
+  },
+  {
+    "email": "083bct052.prabesh@pcampus.edu.np",
+    "name": "Prabesh Acharya",
+    "eventSlug": "2026-backend101",
+    "templateId": "2026-backend101"
+  },
+  {
+    "email": "sprabesh475@gmail.com",
+    "name": "Prabesh Sharma",
+    "eventSlug": "2026-backend101",
+    "templateId": "2026-backend101"
+  },
+  {
+    "email": "082bct046.prajwal@pcampus.edu.np",
+    "name": "Prajwal Panthi",
+    "eventSlug": "2026-backend101",
+    "templateId": "2026-backend101"
+  },
+  {
+    "email": "pratikbhattarai64@gmail.com",
+    "name": "Pratik Bhattarai",
+    "eventSlug": "2026-backend101",
+    "templateId": "2026-backend101"
+  },
+  {
+    "email": "hwpratik22@gmail.com",
+    "name": "Pratik Poudel",
+    "eventSlug": "2026-backend101",
+    "templateId": "2026-backend101"
+  },
+  {
+    "email": "083bct064.pratosh@pcampus.edu.np",
+    "name": "Pratosh Baral",
+    "eventSlug": "2026-backend101",
+    "templateId": "2026-backend101"
+  },
+  {
+    "email": "iampremacharya@gmail.com",
+    "name": "Prem Acharya",
+    "eventSlug": "2026-backend101",
+    "templateId": "2026-backend101"
+  },
+  {
+    "email": "rajesh.astron6@gmail.com",
+    "name": "Rajesh Poudel",
+    "eventSlug": "2026-backend101",
+    "templateId": "2026-backend101"
+  },
+  {
+    "email": "082bct066.sakshi@pcampus.edu.np",
+    "name": "Sakshi Dev",
+    "eventSlug": "2026-backend101",
+    "templateId": "2026-backend101"
+  },
+  {
+    "email": "083bct095.yathartha@pcampus.edu.np",
+    "name": "Yathartha Shah",
+    "eventSlug": "2026-backend101",
+    "templateId": "2026-backend101"
   }
 ];
 
